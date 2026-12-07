@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"
     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
@@ -5,5 +6,16 @@
         <title>PhysicsLab Updates</title>
         <description>Official game updates</description>
         <language>en</language>
+        <item>
+            <title>PhysicsLab V4.0.4</title>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>4.0.4</sparkle:shortVersionString>
+            <description>Major graphics, performance and gameplay improvements.</description>
+            <enclosure
+                url="https://github.com/Ryanie123/PhysicsLab-Updates/releases/download/v4.0.4/PhysicsLab-4.0.4.zip"
+                sparkle:edSignature="bqWFxWJWuja3pNvB/ZJXD343sZ0onQgJeS1PXCSE4TJ156o29v9rtyOg3XQjzpfOGSXwJGqaO+zLRdZLbiYyCA=="
+                length="7749783"
+                type="application/octet-stream" />
+        </item>
     </channel>
 </rss>
