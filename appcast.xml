@@ -1,11 +1,17 @@
-<item>
-    <title>PhysicsLab V6.0.0</title>
-    <sparkle:version>4</sparkle:version>
-    <sparkle:shortVersionString>6.0.0</sparkle:shortVersionString>
-    <description>Major V6 gameplay and physics update.</description>
-    <enclosure
-        url="https://github.com/Ryanie123/PhysicsLab-Updates/releases/download/v6.0.0/PhysicsLab-6.0.0.zip"
-        sparkle:edSignature="PkOWPpeA6PF6YLoX2L7jusxE2rzxTjLXJvV88pYHTfR0f6yzOzd1FqK4ytjHwra+/j1AlQL+RasK1tpcaT+CBw=="
-        length="127444112"
-        type="application/octet-stream" />
-</item>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>PhysicsLab Updates</title>
+        <item>
+            <title>PhysicsLab V6.0.0</title>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>6.0.0</sparkle:shortVersionString>
+            <description>Major V6 gameplay and physics update.</description>
+            <enclosure
+                url="https://github.com/Ryanie123/PhysicsLab-Updates/releases/download/v6.0.0/PhysicsLab-6.0.0.zip"
+                sparkle:edSignature="PkOWPpeA6PF6YLoX2L7jusxE2rzxTjLXJvV88pYHTfR0f6yzOzd1FqK4ytjHwra+/j1AlQL+RasK1tpcaT+CBw=="
+                length="127444112"
+                type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
