@@ -1,20 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0"
-     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-    <channel>
-        <title>PhysicsLab Updates</title>
-        <description>Official game updates</description>
-        <language>en</language>
-        <item>
-            <title>PhysicsLab V5.6.6</title>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>5.6.6</sparkle:shortVersionString>
-            <description>New weapon models, improved animations, sandbox features and bug fixes.</description>
-            <enclosure
-                url="https://github.com/Ryanie123/PhysicsLab-Updates/releases/download/v5.6.6/PhysicsLab-5.6.6.zip"
-                sparkle:edSignature="94lSemfQmUra3ow2V+Fb6ECOovbjViPdl5YnsDFVaQPOWm4GWPZWcVg7dwl6ushZAQj7rTgcNyE/M2T86gRBDg=="
-                length="121524056"
-                type="application/octet-stream" />
-        </item>
-    </channel>
-</rss>
+<item>
+    <title>PhysicsLab V6.0.0</title>
+    <sparkle:version>4</sparkle:version>
+    <sparkle:shortVersionString>6.0.0</sparkle:shortVersionString>
+    <description>Major V6 gameplay and physics update.</description>
+    <enclosure
+        url="https://github.com/Ryanie123/PhysicsLab-Updates/releases/download/v6.0.0/PhysicsLab-6.0.0.zip"
+        sparkle:edSignature="PkOWPpeA6PF6YLoX2L7jusxE2rzxTjLXJvV88pYHTfR0f6yzOzd1FqK4ytjHwra+/j1AlQL+RasK1tpcaT+CBw=="
+        length="127444112"
+        type="application/octet-stream" />
+</item>
